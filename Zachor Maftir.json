@@ -1,0 +1,62 @@
+{
+  "name": "Zachor Maftir",
+  "description": "Zachor Maftir  Deuteronomy 25:17-19",
+  "lines": [
+    {
+      "lineName": "Line_01",
+      "tropes": [
+        "ZakefGadol",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "EtNachTah",
+        "Tipchah",
+        "Merchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "Line_02",
+      "tropes": [
+        "Kadma",
+        "V'azlah",
+        "Rvi'i",
+        "Mapach",
+        "PashTa",
+        "Munach",
+        "Katon",
+        "Tipchah",
+        "Munach",
+        "EtNachTah",
+        "Merchah",
+        "Tipchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "Line_03",
+      "tropes": [
+        "Pazer",
+        "Munach",
+        "Munach",
+        "Munach-l'garmeih",
+        "T'LishaGadola",
+        "Kadma-V'azlah",
+        "Rvi'i",
+        "PashTa",
+        "Munach",
+        "T'LishaGadola",
+        "Kadma",
+        "Mapach",
+        "PashTa",
+        "Katon",
+        "PashTa",
+        "Munach",
+        "Katon",
+        "Tipchah",
+        "EtNachTah",
+        "SofAliyah3"
+      ]
+    }
+  ]
+}
