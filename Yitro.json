@@ -1,0 +1,208 @@
+{
+  "name": "NewYitro",
+  "description": "Description",
+  "lines": [
+    {
+      "lineName": "20:01",
+      "tropes": [
+        "Munach",
+        "Katon",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:02",
+      "tropes": [
+        "PashTa",
+        "Munach-Katon",
+        "Munach",
+        "T'LishaK'tanah",
+        "Kadma-V'azlah",
+        "Munach-Rvi'i"
+      ]
+    },
+    {
+      "lineName": "20:03",
+      "tropes": [
+        "Munach",
+        "Munach",
+        "T'LishaK'tanah",
+        "Kadma-V'azlah",
+        "Rvi'i"
+      ]
+    },
+    {
+      "lineName": "20:04",
+      "tropes": [
+        "Munach",
+        "Munach",
+        "Munach-L'garmeih",
+        "Pazer",
+        "Munach",
+        "Munach-L'garmeih",
+        "Pazer",
+        "T'LishaK'tanah",
+        "Kadma-V'azlah",
+        "Merchah",
+        "Munach-L'garmeih",
+        "Munach-Rvi'i"
+      ]
+    },
+    {
+      "lineName": "20:05",
+      "tropes": [
+        "Munach",
+        "Zarka",
+        "Munach",
+        "Segol",
+        "Munach",
+        "Gershayim",
+        "Mapach",
+        "Kadma",
+        "Munach-Katon",
+        "T'LishaGadola",
+        "Kadma",
+        "Darga",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "EtNacTah"
+      ]
+    },
+    {
+      "lineName": "20:06",
+      "tropes": [
+        "Mapach",
+        "PashTa",
+        "Katon",
+        "Tipchah",
+        "Merchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:07",
+      "tropes": [
+        "Merchah",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "EtNachTah",
+        "Munach",
+        "Mapach",
+        "Kadma",
+        "Katon",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:08",
+      "tropes": [
+        "T'LishaK'tanah",
+        "Kadma-V'azlah",
+        "Rvi'i"
+      ]
+    },
+    {
+      "lineName": "20:09",
+      "tropes": [
+        "Munach",
+        "Munach",
+        "Zarka",
+        "Munach",
+        "Segol"
+      ]
+    },
+    {
+      "lineName": "20:10",
+      "tropes": [
+        "Kadma-V'azlah",
+        "Munach",
+        "Munach-Rvi'i",
+        "Munach",
+        "Munach",
+        "Pazer",
+        "Munach",
+        "T'LishaGadola",
+        "Kadma-V'azlah",
+        "Rvi'i",
+        "Kadma",
+        "Munach-Katon"
+      ]
+    },
+    {
+      "lineName": "20:11",
+      "tropes": [
+        "Munach",
+        "T'LishaK'tanah",
+        "Kadma-V'azlah",
+        "Munach-Rvi'i",
+        "PashTa",
+        "Katon",
+        "Tipchah",
+        "Munach",
+        "EtNachTah",
+        "Rvi'i",
+        "Darga",
+        "Tvir",
+        "Merchah",
+        "Tipchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:12",
+      "tropes": [
+        "Merchah",
+        "Tipchah",
+        "EtNachTah",
+        "PashTa",
+        "Munach-Katon",
+        "Y'tiv",
+        "Katon",
+        "Merchah",
+        "Tipchah",
+        "Merchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:13",
+      "tropes": [
+        "Tipchah",
+        "SofPaSuk",
+        "Tipchah",
+        "SofPaSuk",
+        "Tipchah",
+        "SofPaSuk",
+        "Merchah",
+        "Tipchah",
+        "Tipchah",
+        "SofPaSuk"
+      ]
+    },
+    {
+      "lineName": "20:14",
+      "tropes": [
+        "Merchah",
+        "Tipchah",
+        "Munach",
+        "EtNachTah",
+        "Gershayim",
+        "Munach-Rvi'i",
+        "Y'tiv",
+        "PashTa",
+        "Munach-Katon",
+        "Tipchah",
+        "Merchah",
+        "SofPaSuk"
+      ]
+    }
+  ]
+}

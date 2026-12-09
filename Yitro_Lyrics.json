@@ -1,0 +1,667 @@
+{
+  "title": "Yitro-PT",
+  "lines": [
+    {
+      "lineName": "EX:20:01",
+      "words": [
+        {
+          "hebrew": "וַיְדַבֵּ֣ר",
+          "translit": "vay'daber"
+        },
+        {
+          "hebrew": "אֱלֹהִ֔ים",
+          "translit": "Elohim"
+        },
+        {
+          "hebrew": "אֵ֛ת",
+          "translit": "et"
+        },
+        {
+          "hebrew": "כׇּל־הַדְּבָרִ֥ים",
+          "translit": "kol-had'varim"
+        },
+        {
+          "hebrew": "הָאֵ֖לֶּה",
+          "translit": "ha'eleh"
+        },
+        {
+          "hebrew": "לֵאמֹֽר׃",
+          "translit": "leimor"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:02",
+      "words": [
+        {
+          "hebrew": "אָֽנֹכִי֙",
+          "translit": "'nchy"
+        },
+        {
+          "hebrew": "יְהוָ֣ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֱלֹהֶ֔יךָ",
+          "translit": "'lhych"
+        },
+        {
+          "hebrew": "אֲשֶׁ֣ר",
+          "translit": "'shr"
+        },
+        {
+          "hebrew": "הוֹצֵאתִ֩יךָ֩",
+          "translit": "hvtz'tych"
+        },
+        {
+          "hebrew": "מֵאֶ֨רֶץ",
+          "translit": "m'rtz"
+        },
+        {
+          "hebrew": "מִצְרַ֜יִם",
+          "translit": "mtzrym"
+        },
+        {
+          "hebrew": "מִבֵּ֣ית",
+          "translit": "mvyt"
+        },
+        {
+          "hebrew": "עֲבָדִ֗ים",
+          "translit": "'vdym"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:03",
+      "words": [
+        {
+          "hebrew": "לֹ֣א",
+          "translit": "lo"
+        },
+        {
+          "hebrew": "יְהוָ֣ה־לְךָ֩",
+          "translit": "Adonai lch"
+        },
+        {
+          "hebrew": "אֱלֹהִ֨ים",
+          "translit": "'lhym'm"
+        },
+        {
+          "hebrew": "אֲחֵרִ֜ים",
+          "translit": "chrym"
+        },
+        {
+          "hebrew": "עַל־פָּנַ֗י",
+          "translit": "'l-fny"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:04",
+      "words": [
+        {
+          "hebrew": "לֹ֣א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תַעֲשֶׂה־לְךָ֣",
+          "translit": "t'shh-lch"
+        },
+        {
+          "hebrew": "פֶ֣סֶל ׀",
+          "translit": "fsl"
+        },
+        {
+          "hebrew": "וְכָל־תְּמוּנָ֡ה",
+          "translit": "vchl-tmvnh"
+        },
+        {
+          "hebrew": "אֲשֶׁ֣ר",
+          "translit": "'shr"
+        },
+        {
+          "hebrew": "בַּשָּׁמַ֣יִם ׀",
+          "translit": "vshmym"
+        },
+        {
+          "hebrew": "מִמַּ֡עַל",
+          "translit": "mm'l"
+        },
+        {
+          "hebrew": "וַֽאֲשֶׁר֩",
+          "translit": "v'shr"
+        },
+        {
+          "hebrew": "בָּאָ֨רֶץ",
+          "translit": "v'rtz"
+        },
+        {
+          "hebrew": "מִתַּ֜חַת",
+          "translit": "mtcht"
+        },
+        {
+          "hebrew": "וַאֲשֶׁ֥ר",
+          "translit": "v'shr"
+        },
+        {
+          "hebrew": "בַּמַּ֣יִם ׀",
+          "translit": "vmym"
+        },
+        {
+          "hebrew": "מִתַּ֣חַת",
+          "translit": "mtcht"
+        },
+        {
+          "hebrew": "לָאָ֗רֶץ",
+          "translit": "l'rtz"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:05",
+      "words": [
+        {
+          "hebrew": "לֹֽא־תִשְׁתַּֽחֲוֶ֣ה",
+          "translit": "l'-tshtchvh"
+        },
+        {
+          "hebrew": "לָהֶם֮",
+          "translit": "lhm"
+        },
+        {
+          "hebrew": "וְלֹ֣א",
+          "translit": "vl'"
+        },
+        {
+          "hebrew": "תָעָבְדֵם֒",
+          "translit": "t'vdm"
+        },
+        {
+          "hebrew": "כִּ֣י",
+          "translit": "chy"
+        },
+        {
+          "hebrew": "אָֽנֹכִ֞י",
+          "translit": "'nchy"
+        },
+        {
+          "hebrew": "יְהוָ֤ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֱלֹהֶ֙יךָ֙",
+          "translit": "'lhych"
+        },
+        {
+          "hebrew": "אֵ֣ל",
+          "translit": "'l"
+        },
+        {
+          "hebrew": "קַנָּ֔א",
+          "translit": "kn'"
+        },
+        {
+          "hebrew": "פֹּ֠קֵ֠ד",
+          "translit": "fkd"
+        },
+        {
+          "hebrew": "עֲוֹ֨ן",
+          "translit": "'vn"
+        },
+        {
+          "hebrew": "אָבֹ֧ת",
+          "translit": "'vt"
+        },
+        {
+          "hebrew": "עַל־בָּנִ֛ים",
+          "translit": "'l-vnym"
+        },
+        {
+          "hebrew": "עַל־שִׁלֵּשִׁ֥ים",
+          "translit": "'l-shlshym"
+        },
+        {
+          "hebrew": "וְעַל־רִבֵּעִ֖ים",
+          "translit": "v'l-rv'ym"
+        },
+        {
+          "hebrew": "לְשֹֽׂנְאָ֑י",
+          "translit": "lshn'y"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:06",
+      "words": [
+        {
+          "hebrew": "וְעֹ֤שֶׂה",
+          "translit": "v'shh"
+        },
+        {
+          "hebrew": "חֶ֙סֶד֙",
+          "translit": "chsd"
+        },
+        {
+          "hebrew": "לַאֲלָפִ֔ים",
+          "translit": "l'lfym"
+        },
+        {
+          "hebrew": "לְאֹֽהֲבַ֖י",
+          "translit": "l'hvy"
+        },
+        {
+          "hebrew": "וּלְשֹֽׁמְרֵ֥י",
+          "translit": "vlshmry"
+        },
+        {
+          "hebrew": "מִצְוֹתָֽי׃",
+          "translit": "mtzvty"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:07",
+      "words": [
+        {
+          "hebrew": "לֹ֥א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תִשָּׂ֛א",
+          "translit": "tsh'"
+        },
+        {
+          "hebrew": "אֶת־שֵֽׁם־יְהוָ֥ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֱלֹהֶ֖יךָ",
+          "translit": "'lhych"
+        },
+        {
+          "hebrew": "לַשָּׁ֑וְא",
+          "translit": "lshv'"
+        },
+        {
+          "hebrew": "כִּ֣י",
+          "translit": "chy"
+        },
+        {
+          "hebrew": "לֹ֤א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "יְנַקֶּה֙",
+          "translit": "ynkh"
+        },
+        {
+          "hebrew": "יְהוָ֔ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֵ֛ת",
+          "translit": "'t"
+        },
+        {
+          "hebrew": "אֲשֶׁר־יִשָּׂ֥א",
+          "translit": "'shr-ysh'"
+        },
+        {
+          "hebrew": "אֶת־שְׁמ֖וֹ",
+          "translit": "'t-shmv"
+        },
+        {
+          "hebrew": "לַשָּֽׁוְא׃",
+          "translit": "lshv'"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:08",
+      "words": [
+        {
+          "hebrew": "זָכוֹר֩",
+          "translit": "zchvr"
+        },
+        {
+          "hebrew": "אֶת־י֨וֹם",
+          "translit": "'t-yvm"
+        },
+        {
+          "hebrew": "הַשַּׁבָּ֜ת",
+          "translit": "hshvt"
+        },
+        {
+          "hebrew": "לְקַדְּשׁ֗וֹ",
+          "translit": "lkdshv"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:09",
+      "words": [
+        {
+          "hebrew": "שֵׁ֣שֶׁת",
+          "translit": "shsht"
+        },
+        {
+          "hebrew": "יָמִ֣ים",
+          "translit": "ymym"
+        },
+        {
+          "hebrew": "תַּֽעֲבֹד֮",
+          "translit": "t'vd"
+        },
+        {
+          "hebrew": "וְעָשִׂ֣יתָ",
+          "translit": "v'shyt"
+        },
+        {
+          "hebrew": "כָּל־מְלַאכְתֶּ֒ךָ֒",
+          "translit": "chl-ml'chtch"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:10",
+      "words": [
+        {
+          "hebrew": "וְי֙וֹם",
+          "translit": "vyvm"
+        },
+        {
+          "hebrew": "הַשְּׁבִיעִ֜י",
+          "translit": "hshvy'y"
+        },
+        {
+          "hebrew": "שַׁבָּ֣ת׀",
+          "translit": "shvt"
+        },
+        {
+          "hebrew": "לַֽיהוָ֣ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֱלֹהֶ֗יךָ",
+          "translit": "'lhych"
+        },
+        {
+          "hebrew": "לֹ֣א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תַעֲשֶׂ֣ה",
+          "translit": "t'shh"
+        },
+        {
+          "hebrew": "כָל־מְלָאכָ֡ה",
+          "translit": "chl-ml'chh"
+        },
+        {
+          "hebrew": "אַתָּ֣ה",
+          "translit": "'th"
+        },
+        {
+          "hebrew": "וּבִנְךָ֣־וּ֠בִתֶּ֠ךָ",
+          "translit": "vvnch vvtch"
+        },
+        {
+          "hebrew": "עַבְדְּךָ֨",
+          "translit": "vdch"
+        },
+        {
+          "hebrew": "וַאֲמָֽתְךָ֜",
+          "translit": "v'mtch"
+        },
+        {
+          "hebrew": "וּבְהֶמְתֶּ֗ךָ",
+          "translit": "vvhmtch"
+        },
+        {
+          "hebrew": "וְגֵֽרְךָ֨",
+          "translit": "vgrch"
+        },
+        {
+          "hebrew": "אֲשֶׁ֣ר",
+          "translit": "'shr"
+        },
+        {
+          "hebrew": "בִּשְׁעָרֶ֔יךָ",
+          "translit": "vsh'rych"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:11",
+      "words": [
+        {
+          "hebrew": "כִּ֣י",
+          "translit": "chy"
+        },
+        {
+          "hebrew": "שֵֽׁשֶׁת־יָמִים֩",
+          "translit": "shsht-ymym"
+        },
+        {
+          "hebrew": "עָשָׂ֨ה",
+          "translit": "'shh"
+        },
+        {
+          "hebrew": "יְהוָ֜ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֶת־הַשָּׁמַ֣יִם",
+          "translit": "'t-hshmym"
+        },
+        {
+          "hebrew": "וְאֶת־הָאָ֗רֶץ",
+          "translit": "v't-h'rtz"
+        },
+        {
+          "hebrew": "אֶת־הַיָּם֙",
+          "translit": "'t-hym"
+        },
+        {
+          "hebrew": "וְאֶת־כָּל־אֲשֶׁר־בָּ֔ם",
+          "translit": "v't-chl-'shr-vm"
+        },
+        {
+          "hebrew": "וַיָּ֖נַח",
+          "translit": "vynch"
+        },
+        {
+          "hebrew": "בַּיּ֣וֹם",
+          "translit": "vyvm"
+        },
+        {
+          "hebrew": "הַשְּׁבִיעִ֑י",
+          "translit": "hshvy'y"
+        },
+        {
+          "hebrew": "עַל־כֵּ֗ן",
+          "translit": "'l-chn"
+        },
+        {
+          "hebrew": "בֵּרַ֧ךְ",
+          "translit": "vrch"
+        },
+        {
+          "hebrew": "יְהוָ֛ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֶת־י֥וֹם",
+          "translit": "'t-yvm"
+        },
+        {
+          "hebrew": "הַשַּׁבָּ֖ת",
+          "translit": "hshvt"
+        },
+        {
+          "hebrew": "וַֽיְקַדְּשֵֽׁהוּ׃",
+          "translit": "vykdshhv"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:12",
+      "words": [
+        {
+          "hebrew": "כַּבֵּ֥ד",
+          "translit": "chvd"
+        },
+        {
+          "hebrew": "אֶת־אָבִ֖יךָ",
+          "translit": "'t-'vych"
+        },
+        {
+          "hebrew": "וְאֶת־אִמֶּ֑ךָ",
+          "translit": "v't-'mch"
+        },
+        {
+          "hebrew": "לְמַ֨עַן֙",
+          "translit": "lm'n"
+        },
+        {
+          "hebrew": "יַאֲרִכ֣וּן",
+          "translit": "y'rchvn"
+        },
+        {
+          "hebrew": "יָמֶ֔יךָ",
+          "translit": "ymych"
+        },
+        {
+          "hebrew": "עַ֚ל",
+          "translit": "al"
+        },
+        {
+          "hebrew": "הָאֲדָמָ֔ה",
+          "translit": "ha-adamah"
+        },
+        {
+          "hebrew": "אֲשֶׁר־יְהוָ֥ה",
+          "translit": "Adonai"
+        },
+        {
+          "hebrew": "אֱלֹהֶ֖יךָ",
+          "translit": "'lhych"
+        },
+        {
+          "hebrew": "נֹתֵ֥ן",
+          "translit": "ntn"
+        },
+        {
+          "hebrew": "לָֽךְ׃",
+          "translit": "lch"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:13",
+      "words": [
+        {
+          "hebrew": "לֹ֖א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תִּרְצָֽח׃",
+          "translit": "trtzch"
+        },
+        {
+          "hebrew": "לֹ֖א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תִּנְאָֽף׃",
+          "translit": "tn'f"
+        },
+        {
+          "hebrew": "לֹ֖א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תִּגְנֹֽב׃",
+          "translit": "tgnv"
+        },
+        {
+          "hebrew": "לֹא־תַעֲנֶ֥ה",
+          "translit": "l'-t'nh"
+        },
+        {
+          "hebrew": "בְרֵֽעֲךָ֖",
+          "translit": "vr'ch"
+        },
+        {
+          "hebrew": "עֵ֥ד",
+          "translit": "'d"
+        },
+        {
+          "hebrew": "שָֽׁקֶר׃",
+          "translit": "shkr"
+        }
+      ]
+    },
+    {
+      "lineName": "EX:20:14",
+      "words": [
+        {
+          "hebrew": "לֹ֥א",
+          "translit": "l'"
+        },
+        {
+          "hebrew": "תַחְמֹ֖ד",
+          "translit": "tchmd"
+        },
+        {
+          "hebrew": "בֵּ֣ית",
+          "translit": "vyt"
+        },
+        {
+          "hebrew": "רֵעֶ֑ךָ",
+          "translit": "r'ch"
+        },
+        {
+          "hebrew": "לֹֽא־תַחְמֹ֞ד",
+          "translit": "l'-tchmd"
+        },
+        {
+          "hebrew": "אֵ֣שֶׁת",
+          "translit": "'sht"
+        },
+        {
+          "hebrew": "רֵעֶ֗ךָ",
+          "translit": "r'ch"
+        },
+        {
+          "hebrew": "וְעַבְדּ֤וֹ",
+          "translit": "v'vdv"
+        },
+        {
+          "hebrew": "וַאֲמָתוֹ֙",
+          "translit": "v'mtv"
+        },
+        {
+          "hebrew": "וְשׁוֹר֣וֹ",
+          "translit": "vshvrv"
+        },
+        {
+          "hebrew": "וַחֲמֹר֔וֹ",
+          "translit": "vchmrv"
+        },
+        {
+          "hebrew": "וְכֹ֖ל",
+          "translit": "vchl"
+        },
+        {
+          "hebrew": "אֲשֶׁ֥ר",
+          "translit": "'shr"
+        },
+        {
+          "hebrew": "לְרֵעֶֽךָ׃",
+          "translit": "lr'ch"
+        }
+      ]
+    }
+  ]
+}
